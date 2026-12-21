@@ -1,5 +1,7 @@
 # Shiftly — Frontend
 
+Le planning de votre équipe, simple et pas cher. Pensé pour les commerçants.
+
 Application web de gestion de planning d'équipe, côté client. Next.js (App Router) + Tailwind CSS.
 
 Backend : [Mc-planning-back](https://github.com/ahmvdd/Mc-planning-back)
